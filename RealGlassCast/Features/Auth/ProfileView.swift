@@ -234,18 +234,26 @@ struct ProfileView: View {
     private var signOutSection: some View {
         VStack(spacing: 0) {
             Button(action: {
-                showLogoutConfirmation = true
+                if authViewModel.isGuest {
+                    HapticManager.shared.impact(style: .medium)
+                    withAnimation {
+                        authViewModel.exitGuestMode()
+                    }
+                    dismiss()
+                } else {
+                    showLogoutConfirmation = true
+                }
             }) {
                 HStack {
                     if authViewModel.isLoading {
                         ProgressView()
                             .scaleEffect(0.9)
                     } else {
-                        Image(systemName: "rectangle.portrait.and.arrow.right")
-                        Text("Sign Out")
+                        Image(systemName: authViewModel.isGuest ? "person.badge.key.fill" : "rectangle.portrait.and.arrow.right")
+                        Text(authViewModel.isGuest ? "Login / Sign Up" : "Sign Out")
                     }
                 }
-                .foregroundColor(.red)
+                .foregroundColor(authViewModel.isGuest ? .blue : .red)
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 14)
                 .background(Color(.secondarySystemGroupedBackground))
