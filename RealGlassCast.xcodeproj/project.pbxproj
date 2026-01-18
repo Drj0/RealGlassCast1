@@ -1,0 +1,705 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A234BA872F1D0CD40083B2B6 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = A234BA862F1D0CD40083B2B6 /* Auth */; };
+		A234BA892F1D0CD40083B2B6 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = A234BA882F1D0CD40083B2B6 /* Functions */; };
+		A234BA8B2F1D0CD40083B2B6 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = A234BA8A2F1D0CD40083B2B6 /* PostgREST */; };
+		A234BA8D2F1D0CD40083B2B6 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = A234BA8C2F1D0CD40083B2B6 /* Realtime */; };
+		A234BA8F2F1D0CD40083B2B6 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = A234BA8E2F1D0CD40083B2B6 /* Storage */; };
+		A234BB342F1D70FC0083B2B6 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A234BB332F1D70FC0083B2B6 /* WidgetKit.framework */; };
+		A234BB362F1D70FC0083B2B6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A234BB352F1D70FC0083B2B6 /* SwiftUI.framework */; };
+		A234BB472F1D70FE0083B2B6 /* GlasscastWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A234BB312F1D70FC0083B2B6 /* GlasscastWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A234BB452F1D70FE0083B2B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A234BA312F1CF4D40083B2B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A234BB302F1D70FC0083B2B6;
+			remoteInfo = GlasscastWidgetExtension;
+		};
+		A234BB5D2F1D75FF0083B2B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A234BA312F1CF4D40083B2B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A234BA382F1CF4D40083B2B6;
+			remoteInfo = RealGlassCast;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A234BB4C2F1D70FE0083B2B6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A234BB472F1D70FE0083B2B6 /* GlasscastWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A234BA392F1CF4D40083B2B6 /* RealGlassCast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RealGlassCast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A234BB312F1D70FC0083B2B6 /* GlasscastWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GlasscastWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A234BB332F1D70FC0083B2B6 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A234BB352F1D70FC0083B2B6 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		A234BB592F1D75FF0083B2B6 /* RealGlassCastTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RealGlassCastTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A234BB482F1D70FE0083B2B6 /* Exceptions for "GlasscastWidget" folder in "GlasscastWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A234BB302F1D70FC0083B2B6 /* GlasscastWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A234BA3B2F1CF4D40083B2B6 /* RealGlassCast */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RealGlassCast;
+			sourceTree = "<group>";
+		};
+		A234BB372F1D70FC0083B2B6 /* GlasscastWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A234BB482F1D70FE0083B2B6 /* Exceptions for "GlasscastWidget" folder in "GlasscastWidgetExtension" target */,
+			);
+			path = GlasscastWidget;
+			sourceTree = "<group>";
+		};
+		A234BB5A2F1D75FF0083B2B6 /* RealGlassCastTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RealGlassCastTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A234BA362F1CF4D40083B2B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A234BA8B2F1D0CD40083B2B6 /* PostgREST in Frameworks */,
+				A234BA892F1D0CD40083B2B6 /* Functions in Frameworks */,
+				A234BA872F1D0CD40083B2B6 /* Auth in Frameworks */,
+				A234BA8F2F1D0CD40083B2B6 /* Storage in Frameworks */,
+				A234BA8D2F1D0CD40083B2B6 /* Realtime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB2E2F1D70FC0083B2B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A234BB362F1D70FC0083B2B6 /* SwiftUI.framework in Frameworks */,
+				A234BB342F1D70FC0083B2B6 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB562F1D75FF0083B2B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A234BA302F1CF4D40083B2B6 = {
+			isa = PBXGroup;
+			children = (
+				A234BA3B2F1CF4D40083B2B6 /* RealGlassCast */,
+				A234BB372F1D70FC0083B2B6 /* GlasscastWidget */,
+				A234BB5A2F1D75FF0083B2B6 /* RealGlassCastTests */,
+				A234BB322F1D70FC0083B2B6 /* Frameworks */,
+				A234BA3A2F1CF4D40083B2B6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A234BA3A2F1CF4D40083B2B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A234BA392F1CF4D40083B2B6 /* RealGlassCast.app */,
+				A234BB312F1D70FC0083B2B6 /* GlasscastWidgetExtension.appex */,
+				A234BB592F1D75FF0083B2B6 /* RealGlassCastTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A234BB322F1D70FC0083B2B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A234BB332F1D70FC0083B2B6 /* WidgetKit.framework */,
+				A234BB352F1D70FC0083B2B6 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A234BA382F1CF4D40083B2B6 /* RealGlassCast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A234BA442F1CF4D50083B2B6 /* Build configuration list for PBXNativeTarget "RealGlassCast" */;
+			buildPhases = (
+				A234BA352F1CF4D40083B2B6 /* Sources */,
+				A234BA362F1CF4D40083B2B6 /* Frameworks */,
+				A234BA372F1CF4D40083B2B6 /* Resources */,
+				A234BB4C2F1D70FE0083B2B6 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A234BB462F1D70FE0083B2B6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A234BA3B2F1CF4D40083B2B6 /* RealGlassCast */,
+			);
+			name = RealGlassCast;
+			packageProductDependencies = (
+				A234BA862F1D0CD40083B2B6 /* Auth */,
+				A234BA882F1D0CD40083B2B6 /* Functions */,
+				A234BA8A2F1D0CD40083B2B6 /* PostgREST */,
+				A234BA8C2F1D0CD40083B2B6 /* Realtime */,
+				A234BA8E2F1D0CD40083B2B6 /* Storage */,
+			);
+			productName = RealGlassCast;
+			productReference = A234BA392F1CF4D40083B2B6 /* RealGlassCast.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A234BB302F1D70FC0083B2B6 /* GlasscastWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A234BB492F1D70FE0083B2B6 /* Build configuration list for PBXNativeTarget "GlasscastWidgetExtension" */;
+			buildPhases = (
+				A234BB2D2F1D70FC0083B2B6 /* Sources */,
+				A234BB2E2F1D70FC0083B2B6 /* Frameworks */,
+				A234BB2F2F1D70FC0083B2B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A234BB372F1D70FC0083B2B6 /* GlasscastWidget */,
+			);
+			name = GlasscastWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = GlasscastWidgetExtension;
+			productReference = A234BB312F1D70FC0083B2B6 /* GlasscastWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A234BB582F1D75FF0083B2B6 /* RealGlassCastTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A234BB5F2F1D75FF0083B2B6 /* Build configuration list for PBXNativeTarget "RealGlassCastTests" */;
+			buildPhases = (
+				A234BB552F1D75FF0083B2B6 /* Sources */,
+				A234BB562F1D75FF0083B2B6 /* Frameworks */,
+				A234BB572F1D75FF0083B2B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A234BB5E2F1D75FF0083B2B6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A234BB5A2F1D75FF0083B2B6 /* RealGlassCastTests */,
+			);
+			name = RealGlassCastTests;
+			packageProductDependencies = (
+			);
+			productName = RealGlassCastTests;
+			productReference = A234BB592F1D75FF0083B2B6 /* RealGlassCastTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A234BA312F1CF4D40083B2B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A234BA382F1CF4D40083B2B6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A234BB302F1D70FC0083B2B6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A234BB582F1D75FF0083B2B6 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = A234BA382F1CF4D40083B2B6;
+					};
+				};
+			};
+			buildConfigurationList = A234BA342F1CF4D40083B2B6 /* Build configuration list for PBXProject "RealGlassCast" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A234BA302F1CF4D40083B2B6;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A234BA3A2F1CF4D40083B2B6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A234BA382F1CF4D40083B2B6 /* RealGlassCast */,
+				A234BB302F1D70FC0083B2B6 /* GlasscastWidgetExtension */,
+				A234BB582F1D75FF0083B2B6 /* RealGlassCastTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A234BA372F1CF4D40083B2B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB2F2F1D70FC0083B2B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB572F1D75FF0083B2B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A234BA352F1CF4D40083B2B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB2D2F1D70FC0083B2B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A234BB552F1D75FF0083B2B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A234BB462F1D70FE0083B2B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A234BB302F1D70FC0083B2B6 /* GlasscastWidgetExtension */;
+			targetProxy = A234BB452F1D70FE0083B2B6 /* PBXContainerItemProxy */;
+		};
+		A234BB5E2F1D75FF0083B2B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A234BA382F1CF4D40083B2B6 /* RealGlassCast */;
+			targetProxy = A234BB5D2F1D75FF0083B2B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A234BA422F1CF4D50083B2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A234BA432F1CF4D50083B2B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A234BA452F1CF4D50083B2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "RealGlassCast needs your location to show weather for your current city.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A234BA462F1CF4D50083B2B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "RealGlassCast needs your location to show weather for your current city.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A234BB4A2F1D70FE0083B2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GlasscastWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GlasscastWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast.GlasscastWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A234BB4B2F1D70FE0083B2B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GlasscastWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GlasscastWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast.GlasscastWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A234BB602F1D75FF0083B2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast.RealGlassCastTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealGlassCast.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealGlassCast";
+			};
+			name = Debug;
+		};
+		A234BB612F1D75FF0083B2B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K2TNWUC747;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = drj.RealGlassCast.RealGlassCastTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealGlassCast.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealGlassCast";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A234BA342F1CF4D40083B2B6 /* Build configuration list for PBXProject "RealGlassCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A234BA422F1CF4D50083B2B6 /* Debug */,
+				A234BA432F1CF4D50083B2B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A234BA442F1CF4D50083B2B6 /* Build configuration list for PBXNativeTarget "RealGlassCast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A234BA452F1CF4D50083B2B6 /* Debug */,
+				A234BA462F1CF4D50083B2B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A234BB492F1D70FE0083B2B6 /* Build configuration list for PBXNativeTarget "GlasscastWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A234BB4A2F1D70FE0083B2B6 /* Debug */,
+				A234BB4B2F1D70FE0083B2B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A234BB5F2F1D75FF0083B2B6 /* Build configuration list for PBXNativeTarget "RealGlassCastTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A234BB602F1D75FF0083B2B6 /* Debug */,
+				A234BB612F1D75FF0083B2B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A234BA862F1D0CD40083B2B6 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		A234BA882F1D0CD40083B2B6 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		A234BA8A2F1D0CD40083B2B6 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		A234BA8C2F1D0CD40083B2B6 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		A234BA8E2F1D0CD40083B2B6 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A234BA852F1D0CD40083B2B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A234BA312F1CF4D40083B2B6 /* Project object */;
+}

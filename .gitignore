@@ -1,0 +1,43 @@
+# Xcode
+.DS_Store
+*/build/
+*.derivedData
+*.xcuserstate
+*.xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xu
+*.csstore
+.generated/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Supabase Secrets
+RealGlassCast/Secrets/Secrets.swift
+
+# Misc
+*.swp
+*~
+.AppleDouble
+.LSOverride
+
+# Icon
+Icon?
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk

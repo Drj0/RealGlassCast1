@@ -1,0 +1,12 @@
+{
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/AppIntent.swift" : {
+    "abi-baseline-json" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension.abi.json",
+    "const-values" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.swiftconstvalues",
+    "dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.d",
+    "diagnostics" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.dia",
+    "objc-header" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-Swift.h",
+    "swiftdoc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension.swiftdoc",
+    "swiftmodule" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension.swiftmodule",
+    "swiftsourceinfo" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension.swiftsourceinfo"
+  }
+}

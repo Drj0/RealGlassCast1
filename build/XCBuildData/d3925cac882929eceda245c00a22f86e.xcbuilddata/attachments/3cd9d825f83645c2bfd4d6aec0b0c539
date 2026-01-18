@@ -1,0 +1,166 @@
+{
+  "" : {
+    "const-values" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary.swiftconstvalues",
+    "dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary.d",
+    "diagnostics" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary.dia",
+    "emit-module-dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary-emit-module.dia",
+    "pch" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCast-primary.swiftdeps"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/ContentView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/AuthError.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthError.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthError.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthError.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/AuthEventLogger.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEventLogger.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEventLogger.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEventLogger.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/AuthService.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthService.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthService.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthService.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/DesignSystem.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/DesignSystem.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/DesignSystem.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/DesignSystem.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/FavoritesRepository.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesRepository.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesRepository.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesRepository.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/FavoritesService.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesService.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesService.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesService.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/GeocodingService.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingService.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingService.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingService.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/HapticManager.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/HapticManager.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/HapticManager.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/HapticManager.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/LocationService.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/LocationService.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/LocationService.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/LocationService.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/SharedWeatherData.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SharedWeatherData.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SharedWeatherData.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SharedWeatherData.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/SupabaseClient.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SupabaseClient.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SupabaseClient.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SupabaseClient.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/WeatherError.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherError.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherError.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherError.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Core/WeatherService.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherService.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherService.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherService.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Auth/AuthView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Auth/AuthViewModel.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthViewModel.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthViewModel.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthViewModel.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Auth/ProfileView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ProfileView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ProfileView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/ProfileView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Settings/SettingsView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Settings/SettingsViewModel.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsViewModel.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsViewModel.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/SettingsViewModel.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Weather/CitySearchView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Weather/CitySearchViewModel.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchViewModel.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchViewModel.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/CitySearchViewModel.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Weather/FavoritesView.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesView.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesView.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoritesView.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Features/Weather/WeatherViewModel.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherViewModel.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherViewModel.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherViewModel.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Models/AuthEvent.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEvent.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEvent.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/AuthEvent.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Models/FavoriteCity.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoriteCity.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoriteCity.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/FavoriteCity.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Models/GeocodingModels.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingModels.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingModels.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeocodingModels.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Models/WeatherModels.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherModels.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherModels.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/WeatherModels.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/RealGlassCastApp.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCastApp.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCastApp.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/RealGlassCastApp.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Secrets/Secrets-Template.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets-Template.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets-Template.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets-Template.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/RealGlassCast/Secrets/Secrets.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/Secrets.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/RealGlassCast.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

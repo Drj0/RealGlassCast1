@@ -1,0 +1,56 @@
+{
+  "" : {
+    "const-values" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.swiftconstvalues",
+    "dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.d",
+    "diagnostics" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.dia",
+    "emit-module-dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary-emit-module.dia",
+    "pch" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetExtension-primary.swiftdeps"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/AppIntent.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/AppIntent.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/AppIntent.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/AppIntent.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/GlasscastWidget.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidget.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidget.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidget.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/GlasscastWidgetBundle.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetBundle.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetBundle.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetBundle.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/GlasscastWidgetControl.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetControl.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetControl.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetControl.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/GlasscastWidgetLiveActivity.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetLiveActivity.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetLiveActivity.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GlasscastWidgetLiveActivity.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/WeatherEntry.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherEntry.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherEntry.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherEntry.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/WeatherProvider.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherProvider.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherProvider.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WeatherProvider.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/GlasscastWidget/WidgetViews.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WidgetViews.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WidgetViews.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/WidgetViews.o"
+  },
+  "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/dheeraj/Documents/xcode/RealGlassCast/build/RealGlassCast.build/Release-iphoneos/GlasscastWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
